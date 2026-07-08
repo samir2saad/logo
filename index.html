@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Training Plan</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;scroll-behavior:smooth}
+body{background:#f7f9fc;color:#111}
+header{position:fixed;top:0;width:100%;background:#fff;padding:15px 8%;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 10px rgba(0,0,0,.08);z-index:1000}
+nav a{text-decoration:none;color:#0b1533;margin:0 14px;font-weight:600}
+nav a:hover{color:#2f6bff}
+.btn{background:#ff6b2c;color:#fff;padding:12px 22px;border-radius:8px;text-decoration:none}
+section{padding:100px 8%}
+.hero{display:flex;align-items:center;justify-content:space-between;min-height:100vh;background:linear-gradient(#fff,#eef4ff)}
+.hero h1{font-size:60px;color:#0b1533}
+.hero h1 span{color:#ff6b2c}
+.hero p{margin:20px 0;font-size:20px;color:#666;max-width:550px}
+.mock{width:420px;height:260px;background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.1);display:flex;align-items:center;justify-content:center;color:#2f6bff;font-size:28px;font-weight:bold}
+h2{text-align:center;font-size:42px;margin-bottom:20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px;margin-top:40px}
+.card{background:#fff;padding:30px;border-radius:15px;box-shadow:0 8px 20px rgba(0,0,0,.08);transition:.3s}
+.card:hover{transform:translateY(-8px)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px}
+.step{background:#2f6bff;color:#fff;padding:25px;border-radius:15px;text-align:center}
+.pricing .card:nth-child(2){border:3px solid #2f6bff;transform:scale(1.05)}
+.price{font-size:42px;color:#2f6bff;margin:15px 0}
+footer{background:#0b1533;color:#fff;text-align:center;padding:30px}
+#topBtn{position:fixed;right:25px;bottom:25px;background:#2f6bff;color:#fff;border:none;width:50px;height:50px;border-radius:50%;display:none;font-size:20px;cursor:pointer}
+@media(max-width:900px){.hero{flex-direction:column;text-align:center;padding-top:120px}.hero h1{font-size:42px}.mock{margin-top:40px;width:100%}}
+</style>
+</head>
+<body>
+<header>
+<div style="display:flex;align-items:center;gap:10px"><strong style="font-size:28px;color:#2f6bff">AI</strong><span>TRAINING PLAN</span></div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">Who We Are</a>
+<a href="#athletes">Athletes</a>
+<a href="#how">How It Works</a>
+<a href="#pricing">Pricing</a>
+</nav>
+<a class="btn" href="#pricing">Join Waitlist</a>
+</header>
+
+<section id="home" class="hero">
+<div>
+<h1><span>Multi‑AI</span><br>Training Planning</h1>
+<p>Personalized AI-powered training plans that adapt to your goals, recovery and performance.</p>
+<a class="btn" href="#about">Get Started</a>
+</div>
+<div class="mock">Training Dashboard</div>
+</section>
+
+<section id="about">
+<h2>Who We Are</h2>
+<p style="text-align:center;max-width:800px;margin:auto">We build intelligent training plans using multiple AI models to help athletes train smarter, recover faster, and perform better.</p>
+<div class="cards">
+<div class="card"><h3>AI Planning</h3><p>Advanced AI creates optimized training schedules.</p></div>
+<div class="card"><h3>Performance</h3><p>Track progress, fatigue and recovery.</p></div>
+<div class="card"><h3>Adaptive</h3><p>Plans automatically evolve as you improve.</p></div>
+</div>
+</section>
+
+<section id="athletes">
+<h2>Athletes Using Our App</h2>
+<div class="cards">
+<div class="card"><h3>Sarah</h3><p>Runner ⭐⭐⭐⭐⭐</p></div>
+<div class="card"><h3>John</h3><p>Cyclist ⭐⭐⭐⭐⭐</p></div>
+<div class="card"><h3>Mike</h3><p>Triathlete ⭐⭐⭐⭐⭐</p></div>
+</div>
+</section>
+
+<section id="how">
+<h2>How You Can Use It</h2>
+<div class="steps">
+<div class="step">1<br>Create Account</div>
+<div class="step">2<br>Set Goals</div>
+<div class="step">3<br>Generate Plan</div>
+<div class="step">4<br>Train & Track</div>
+</div>
+</section>
+
+<section id="pricing" class="pricing">
+<h2>Subscriptions</h2>
+<div class="cards">
+<div class="card"><h3>Free</h3><div class="price">$0</div><p>Basic AI Plan</p></div>
+<div class="card"><h3>Pro</h3><div class="price">$19</div><p>Unlimited AI Plans</p></div>
+<div class="card"><h3>Elite</h3><div class="price">$39</div><p>Coaching & Analytics</p></div>
+</div>
+</section>
+
+<footer>© 2026 AI Training Plan. All rights reserved.</footer>
+
+<button id="topBtn">↑</button>
+<script>
+const btn=document.getElementById('topBtn');
+window.onscroll=()=>{btn.style.display=window.scrollY>300?'block':'none';}
+btn.onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
+</script>
+</body>
+</html>
